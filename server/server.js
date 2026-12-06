@@ -6,7 +6,10 @@ import os from "os";
 import path from "path";
 
 const app = express();
-app.use(cors({ exposedHeaders: ["Content-Length"] }));
+
+// Kaun si website is server ko use kar sakti hai
+const origins = process.env.ALLOWED_ORIGIN ? process.env.ALLOWED_ORIGIN.split(",") : true;
+app.use(cors({ origin: origins, exposedHeaders: ["Content-Length"] }));
 app.use(express.json());
 
 // ---------- Sirf in sites ki ijazat ----------
@@ -133,4 +136,5 @@ app.get("/api/download", (req, res) => {
   });
 });
 
-app.listen(3001, () => console.log("✅ Server chal raha hai: http://localhost:3001"));
+const PORT = process.env.PORT || 3001;
+app.listen(PORT, () => console.log(`✅ Server chal raha hai: http://localhost:${PORT}`));

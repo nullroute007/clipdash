@@ -1,6 +1,13 @@
 # ClipDash
 
-> ClipDash is a free web app to download videos from YouTube, TikTok, Instagram, Facebook and X by pasting a link. Video up to 4K (MP4) and MP3 320kbps. No signup.
+> ClipDash is a free web app to download videos from YouTube, TikTok, Instagram, Facebook and X by pasting a link. Video up to 4K (MP4) and audio MP3 at 320kbps. No signup needed.
+
+## What it does
+
+- Accepts a public video link and removes tracking parameters automatically
+- Shows available qualities and the file size before download
+- Downloads video (MP4) or audio (MP3) to the user's device
+- Works in light mode and dark mode
 
 ## Supported platforms
 
@@ -13,8 +20,9 @@
 ## Limits
 
 - Private, deleted or age-restricted videos cannot be downloaded
-- Users must only download content you own or have permission to download
+- Users must only download content they own or have permission to download
 
 ## Links
 
-- [Home](https://yourdomain.com/)
+- [Home](https://aapkadomain.com/)
+- [Sitemap](https://aapkadomain.com/sitemap.xml)
