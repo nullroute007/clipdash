@@ -6,7 +6,7 @@ import os from "os";
 import path from "path";
 
 const app = express();
-
+app.get("/", (req, res) => res.send("ClipDash server OK"));
 // Kaun si website is server ko use kar sakti hai
 const origins = process.env.ALLOWED_ORIGIN ? process.env.ALLOWED_ORIGIN.split(",") : true;
 app.use(cors({ origin: origins, exposedHeaders: ["Content-Length"] }));
